@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Abdelrahman Ahmed, a creative Graphic Designer specializing in visual design, branding, and photo manipulation.">
+    <title>Abdelrahman Ahmed | Graphic Designer</title>
+
+    <!-- Google Fonts: Outfit, Inter, and Cairo for Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Mandatory Salawat Gate Overlay -->
+    <div id="salawat-gate" class="salawat-gate" role="dialog" aria-modal="true" aria-labelledby="salawat-title" dir="rtl">
+        <canvas id="salawat-particles" class="salawat-particles" aria-hidden="true"></canvas>
+        <div class="salawat-ambient-glow" aria-hidden="true"></div>
+
+        <div class="salawat-card" id="salawat-card">
+            <h1 id="salawat-title" class="salawat-heading">صلي على النبي كسبنا حسنات و اكسب حسنات</h1>
+
+            <div class="salawat-avatar-zone" id="salawat-avatar-zone">
+                <div class="salawat-bubble" id="salawat-bubble" aria-live="polite">
+                    <span class="salawat-bubble-text" id="salawat-bubble-text">يلا يا صاحبي صلي على النبي وهتكسب حسنات ببلاش! ✨</span>
+                </div>
+
+                <div class="salawat-avatar-stage" id="salawat-avatar-stage">
+                    <span class="salawat-avatar-aura" aria-hidden="true"></span>
+                    <span class="salawat-avatar-ring" aria-hidden="true"></span>
+                    <div class="salawat-avatar-frame" id="salawat-avatar-frame">
+                        <img src="assets/character_avatar.png" alt="الأفتار بيتكلم معاك" class="salawat-avatar-img" id="salawat-avatar-img">
+                        <img src="assets/character_avatar_wink.png" alt="" class="salawat-avatar-img salawat-avatar-wink" id="salawat-avatar-wink" aria-hidden="true">
+                    </div>
+                </div>
+            </div>
+
+            <div class="salawat-btn-wrap">
+                <button type="button" class="salawat-btn" id="salawat-btn">
+                    <span class="salawat-btn-shine" aria-hidden="true"></span>
+                    <span class="salawat-btn-ripple-host" id="salawat-ripple-host" aria-hidden="true"></span>
+                    <i class="fa-solid fa-heart salawat-btn-icon" aria-hidden="true"></i>
+                    <span class="salawat-btn-label">صلي على النبي</span>
+                </button>
+            </div>
+
+            <div class="salawat-enter-box" id="salawat-enter-box" hidden>
+                <div class="salawat-enter-bar" aria-hidden="true">
+                    <span class="salawat-enter-fill" id="salawat-enter-fill"></span>
+                </div>
+                <button type="button" class="salawat-enter-now" id="salawat-enter-now">
+                    <span>دخول الموقع</span>
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3D Cosmic Space Animated Canvas Background -->
+    <canvas id="space-canvas"></canvas>
+    <!-- Floating Adobe Creative Cloud Icons Background Layer -->
+    <div id="adobe-bg-layer" class="adobe-bg-layer" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo brand-logo" id="brand-logo" title="Shaparo | Abdelrahman Ahmed">
+                <div class="navbar-infinity-wrapper" id="navbar-infinity-badge">
+                    <svg class="navbar-infinity-svg" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="nav-inf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#38bdf8" />
+                                <stop offset="50%" stop-color="#818cf8" />
+                                <stop offset="100%" stop-color="#c084fc" />
+                            </linearGradient>
+                            <filter id="nav-inf-glow" x="-25%" y="-25%" width="150%" height="150%">
+                                <feGaussianBlur stdDeviation="1.5" result="glow"/>
+                                <feMerge>
+                                    <feMergeNode in="glow"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Passive outline track -->
+                        <path class="nav-inf-track" d="M 30,15 C 24,7 18,6 13,6 C 5.5,6 3.5,11 3.5,15 C 3.5,19 5.5,24 13,24 C 18,24 24,23 30,15 C 36,7 42,6 47,6 C 54.5,6 56.5,11 56.5,15 C 56.5,19 54.5,24 47,24 C 42,24 36,23 30,15 Z" />
+                        <!-- Flowing neon laser beam -->
+                        <path class="nav-inf-pulse" d="M 30,15 C 24,7 18,6 13,6 C 5.5,6 3.5,11 3.5,15 C 3.5,19 5.5,24 13,24 C 18,24 24,23 30,15 Z" />
+                    </svg>
+                    <span class="nav-inf-spark"></span>
+                </div>
+                <div class="logo-name-group">
+                    <span class="logo-text-main">Shaparo</span>
+                    <span class="logo-text-sub" data-i18n="logo-sub">Design</span>
+                </div>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-i18n="nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav-about">About</a></li>
+                <li><a href="#services" class="nav-link" data-i18n="nav-services">Services</a></li>
+                <li><a href="#portfolio" class="nav-link" data-i18n="nav-work">Work</a></li>
+                <li><a href="#contact" class="nav-link contact-btn" data-i18n="nav-contact">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </li>
+                <li>
+                    <button id="lang-toggle" class="lang-toggle" aria-label="Switch Language">
+                        AR
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-grid-layout">
+                <div class="hero-text">
+                    <div class="hero-brand-badge animate-up">
+                        <span class="badge-inf-icon"><i class="fa-solid fa-infinity"></i></span>
+                        <span class="badge-brand-title">SHAPARO ✦ STUDIO</span>
+                    </div>
+                    <h2 class="animate-up delay-100" data-i18n="hero-subtitle">Graphic Designer</h2>
+                    <h1 class="animate-up delay-200" data-i18n="hero-title">Designing Experiences,<br> Not Just Visuals.</h1>
+                    <p class="animate-up delay-300" data-i18n="hero-desc">Creative graphic designer crafting visually compelling narratives with precision and passion. I transform concepts into impactful realities.</p>
+                    <div class="hero-btns animate-up delay-400">
+                        <a href="#portfolio" class="btn btn-primary" data-i18n="hero-btn-work">View My Work</a>
+                        <a href="#contact" class="btn btn-outline" data-i18n="hero-btn-contact">Let's Talk</a>
+                    </div>
+                </div>
+                <div class="hero-visual animate-up delay-200" id="hero-character-stage">
+                    <div class="character-aura"></div>
+                    <div class="image-wrapper character-card" id="character-card">
+                        <div class="character-speech-bubble" id="character-bubble">
+                            <span id="character-speech-text" data-i18n="character-speech">أهلاً بيك! نورت موقعي 👋</span>
+                        </div>
+                        <div class="character-wave-stage" id="character-wave-stage">
+                            <img src="assets/character_avatar_wave_hand.png" alt="" class="character-layer-hand" id="character-wave-hand" aria-hidden="true">
+                            <img src="assets/character_avatar_wave_body.png" alt="Abdelrahman Ahmed - Creative Avatar waving Hi" class="character-layer-body">
+                            <span class="wave-spark spark-1" aria-hidden="true"></span>
+                            <span class="wave-spark spark-2" aria-hidden="true"></span>
+                        </div>
+                    </div>
+                    <!-- Animated Floating Adobe Program Badges -->
+                    <div class="adobe-badge badge-ps" title="Adobe Photoshop">Ps</div>
+                    <div class="adobe-badge badge-ai" title="Adobe Illustrator">Ai</div>
+                    <div class="adobe-badge badge-ae" title="Adobe After Effects">Ae</div>
+                    <div class="adobe-badge badge-pr" title="Adobe Premiere Pro">Pr</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <!-- Mouse scroll animation -->
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-creative reveal-left">
+                <div class="creative-name-container">
+                    <h2 class="huge-text" data-i18n="about-huge-firstname">Abdel<br>rahman</h2>
+                    <h2 class="huge-text stroke-text" data-i18n="about-huge-lastname">Ahmed</h2>
+                    <div class="decorative-line"></div>
+                </div>
+            </div>
+            <div class="about-text reveal-right">
+                <span class="section-subtitle" data-i18n="about-subtitle">Who I Am</span>
+                <h2 class="section-title" data-i18n="about-title">Driven by Precision & Passion</h2>
+                <p data-i18n="about-desc-1">I am a visual storyteller with a relentless drive for creative excellence. With over a year of hands-on experience, I don't just design; I solve problems visually. My approach fuses artistic intuition with technical mastery, ensuring every pixel serves a purpose.</p>
+                <p data-i18n="about-desc-2">From strong conceptual foundations to the final polished export, I prioritize client goals and aesthetic harmony above all. I work across multiple disciplines, believing that versatility is key to modern design.</p>
+ 
+                <div class="skills-wrapper">
+                    <h3 data-i18n="about-skills-title">Technical Arsenal</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-i18n="skill-ps"><i class="fa-solid fa-paintbrush"></i> Photoshop</div>
+                        <div class="skill-item" data-i18n="skill-ai"><i class="fa-solid fa-vector-square"></i> Illustrator</div>
+                        <div class="skill-item" data-i18n="skill-id"><i class="fa-solid fa-book-open"></i> InDesign</div>
+                        <div class="skill-item" data-i18n="skill-pr"><i class="fa-solid fa-video"></i> Premiere Pro</div>
+                        <div class="skill-item" data-i18n="skill-ae"><i class="fa-solid fa-film"></i> After Effects</div>
+                        <div class="skill-item" data-i18n="skill-ch"><i class="fa-solid fa-mask"></i> Character Animator</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header center-text">
+                <span class="section-subtitle" data-i18n="services-subtitle">What I Do</span>
+                <h2 class="section-title" data-i18n="services-title">Design Solutions</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="icon-box"><i class="fa-solid fa-hashtag"></i></div>
+                    <h3 data-i18n="service-1-title">Social Media Design</h3>
+                    <p data-i18n="service-1-desc">Engaging visuals designed to capture attention and drive audience interaction across all platforms.</p>
+                </div>
+                <div class="service-card reveal-up delay-100">
+                    <div class="icon-box"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3 data-i18n="service-2-title">Visual Identity</h3>
+                    <p data-i18n="service-2-desc">Cohesive visual systems and post designs that define and elevate your brand's unique voice.</p>
+                </div>
+                <div class="service-card reveal-up delay-200">
+                    <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 data-i18n="service-3-title">Photo Manipulation</h3>
+                    <p data-i18n="service-3-desc">High-end retouching, color correction, and surreal composition for professional-grade imagery.</p>
+                </div>
+                <div class="service-card reveal-up delay-300">
+                    <div class="icon-box"><i class="fa-solid fa-play"></i></div>
+                    <h3 data-i18n="service-4-title">Motion Graphics</h3>
+                    <p data-i18n="service-4-desc">Bringing static ideas to life with dynamic motion, video editing, and visual storytelling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative Capabilities Section (Replaces Selected Projects) -->
+    <section id="portfolio" class="portfolio capabilities-section section-padding">
+        <div class="container">
+            <div class="section-header center-text">
+                <span class="section-subtitle" data-i18n="cap-subtitle">What I Can Do</span>
+                <h2 class="section-title" data-i18n="cap-title">Crafted For Your Brand</h2>
+                <p class="capabilities-intro" data-i18n="cap-intro">Pick any style you need — every piece is tailored from scratch to make your brand impossible to ignore.</p>
+            </div>
+
+            <!-- Interactive Category Filter Pills -->
+            <div class="cap-filters" role="tablist" aria-label="Work Categories">
+                <button type="button" class="cap-filter-btn active" data-filter="all" data-i18n="cap-filter-all">All</button>
+                <button type="button" class="cap-filter-btn" data-filter="branding" data-i18n="cap-filter-branding">Branding & Social</button>
+                <button type="button" class="cap-filter-btn" data-filter="photo" data-i18n="cap-filter-photo">Photo & Print</button>
+                <button type="button" class="cap-filter-btn" data-filter="motion" data-i18n="cap-filter-motion">Motion & 2D</button>
+            </div>
+
+            <div class="capabilities-grid" id="capabilities-grid">
+                <!-- Capability 1: Featured Social Media -->
+                <article class="cap-card cap-featured reveal-up" data-category="branding">
+                    <div class="cap-card-glow" aria-hidden="true"></div>
+                    <div class="cap-visual visual-social" aria-hidden="true">
+                        <div class="mini-post mini-post-back"></div>
+                        <div class="mini-post mini-post-mid"></div>
+                        <div class="mini-post mini-post-front">
+                            <span class="mini-dot"></span>
+                            <span class="mini-bar w-70"></span>
+                            <span class="mini-bar w-45"></span>
+                            <span class="mini-heart"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                    </div>
+                    <div class="cap-body">
+                        <div class="cap-meta">
+                            <span class="cap-badge"><i class="fa-solid fa-hashtag"></i> <span data-i18n="cap-1-tag">High Engagement</span></span>
+                            <div class="cap-tools"><span>Ps</span><span>Ai</span></div>
+                        </div>
+                        <h3 data-i18n="cap-1-title">Scroll-Stopping Social Campaigns</h3>
+                        <p data-i18n="cap-1-desc">Complete Instagram, Facebook & TikTok visual suites — launch posts, carousels, stories, and ad creatives built to convert.</p>
+                        <div class="cap-chips">
+                            <span data-i18n="cap-1-c1">Ad Creatives</span>
+                            <span data-i18n="cap-1-c2">Carousels</span>
+                            <span data-i18n="cap-1-c3">Story Kits</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Capability 2: Brand & Visual Identity -->
+                <article class="cap-card reveal-up delay-100" data-category="branding">
+                    <div class="cap-card-glow" aria-hidden="true"></div>
+                    <div class="cap-visual visual-brand" aria-hidden="true">
+                        <div class="swatch swatch-1"></div>
+                        <div class="swatch swatch-2"></div>
+                        <div class="swatch swatch-3"></div>
+                        <span class="brand-type-aa">Aa</span>
+                    </div>
+                    <div class="cap-body">
+                        <div class="cap-meta">
+                            <span class="cap-badge"><i class="fa-solid fa-layer-group"></i> <span data-i18n="cap-2-tag">Identity</span></span>
+                            <div class="cap-tools"><span>Ai</span><span>Id</span></div>
+                        </div>
+                        <h3 data-i18n="cap-2-title">Brand & Visual Identity</h3>
+                        <p data-i18n="cap-2-desc">Logos, color palettes, typography rules, and clean brand guidelines that give your business an unforgettable look.</p>
+                        <div class="cap-chips">
+                            <span data-i18n="cap-2-c1">Logos</span>
+                            <span data-i18n="cap-2-c2">Color Systems</span>
+                            <span data-i18n="cap-2-c3">Guidelines</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Capability 3: Photo Manipulation & Retouching -->
+                <article class="cap-card reveal-up delay-200" data-category="photo">
+                    <div class="cap-card-glow" aria-hidden="true"></div>
+                    <div class="cap-visual visual-photo" aria-hidden="true">
+                        <div class="lens-ring"></div>
+                        <div class="lens-core"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    </div>
+                    <div class="cap-body">
+                        <div class="cap-meta">
+                            <span class="cap-badge"><i class="fa-solid fa-image"></i> <span data-i18n="cap-3-tag">Compositing</span></span>
+                            <div class="cap-tools"><span>Ps</span><span>Lr</span></div>
+                        </div>
+                        <h3 data-i18n="cap-3-title">Photo Manipulation & Retouch</h3>
+                        <p data-i18n="cap-3-desc">Cinematic lighting, surreal composites, product staging, and crisp color grading ready for ads and thumbnails.</p>
+                        <div class="cap-chips">
+                            <span data-i18n="cap-3-c1">Product Ads</span>
+                            <span data-i18n="cap-3-c2">Thumbnails</span>
+                            <span data-i18n="cap-3-c3">Color Grade</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Capability 4: Motion Graphics & Video -->
+                <article class="cap-card reveal-up delay-100" data-category="motion">
+                    <div class="cap-card-glow" aria-hidden="true"></div>
+                    <div class="cap-visual visual-motion" aria-hidden="true">
+                        <div class="eq-bar b1"></div>
+                        <div class="eq-bar b2"></div>
+                        <div class="eq-bar b3"></div>
+                        <div class="eq-bar b4"></div>
+                        <div class="eq-bar b5"></div>
+                        <span class="play-chip"><i class="fa-solid fa-play"></i></span>
+                    </div>
+                    <div class="cap-body">
+                        <div class="cap-meta">
+                            <span class="cap-badge"><i class="fa-solid fa-film"></i> <span data-i18n="cap-4-tag">Motion</span></span>
+                            <div class="cap-tools"><span>Ae</span><span>Pr</span></div>
+                        </div>
+                        <h3 data-i18n="cap-4-title">Motion Graphics & Reels</h3>
+                        <p data-i18n="cap-4-desc">Dynamic logo reveals, kinetic typography, smooth transitions, and snappy editing built to keep viewers watching.</p>
+                        <div class="cap-chips">
+                            <span data-i18n="cap-4-c1">Reels & Shorts</span>
+                            <span data-i18n="cap-4-c2">Logo Intros</span>
+                            <span data-i18n="cap-4-c3">Video Editing</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Capability 5: 2D Character Animation -->
+                <article class="cap-card reveal-up delay-200" data-category="motion">
+                    <div class="cap-card-glow" aria-hidden="true"></div>
+                    <div class="cap-visual visual-character" aria-hidden="true">
+                        <div class="rig-node n1"></div>
+                        <div class="rig-node n2"></div>
+                        <div class="rig-node n3"></div>
+                        <div class="rig-icon"><i class="fa-solid fa-masks-theater"></i></div>
+                    </div>
+                    <div class="cap-body">
+                        <div class="cap-meta">
+                            <span class="cap-badge"><i class="fa-solid fa-face-smile"></i> <span data-i18n="cap-5-tag">Character</span></span>
+                            <div class="cap-tools"><span>Ch</span><span>Ai</span></div>
+                        </div>
+                        <h3 data-i18n="cap-5-title">2D Character Animation</h3>
+                        <p data-i18n="cap-5-desc">Custom rigged 2D mascots and talking characters with expressive lip-sync for explainer videos and social content.</p>
+                        <div class="cap-chips">
+                            <span data-i18n="cap-5-c1">Rigging</span>
+                            <span data-i18n="cap-5-c2">Lip-Sync</span>
+                            <span data-i18n="cap-5-c3">Mascots</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Capability 6: Print & Editorial Typography -->
+                <article class="cap-card reveal-up delay-300" data-category="photo">
+                    <div class="cap-card-glow" aria-hidden="true"></div>
+                    <div class="cap-visual visual-print" aria-hidden="true">
+                        <div class="poster-sheet p-back"></div>
+                        <div class="poster-sheet p-front">
+                            <span class="p-circle"></span>
+                            <span class="p-line"></span>
+                            <span class="p-line short"></span>
+                        </div>
+                    </div>
+                    <div class="cap-body">
+                        <div class="cap-meta">
+                            <span class="cap-badge"><i class="fa-solid fa-book-open"></i> <span data-i18n="cap-6-tag">Print & Type</span></span>
+                            <div class="cap-tools"><span>Id</span><span>Ai</span></div>
+                        </div>
+                        <h3 data-i18n="cap-6-title">Posters, Print & Layouts</h3>
+                        <p data-i18n="cap-6-desc">Sharp event posters, menus, flyers, and editorial layouts crafted with bold typography and print-ready precision.</p>
+                        <div class="cap-chips">
+                            <span data-i18n="cap-6-c1">Posters</span>
+                            <span data-i18n="cap-6-c2">Menus & Flyers</span>
+                            <span data-i18n="cap-6-c3">Typography</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Creative CTA Strip -->
+            <div class="cap-cta-strip reveal-up">
+                <div class="cap-cta-copy">
+                    <h3 data-i18n="cap-cta-title">Have an idea in mind?</h3>
+                    <p data-i18n="cap-cta-desc">Tell me what you're imagining — I'll turn it into a sharp, scroll-stopping visual.</p>
+                </div>
+                <a href="#contact" class="btn btn-primary" data-i18n="cap-cta-btn">Start a Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Timeline Section -->
+    <section class="experience section-padding">
+        <div class="container">
+            <div class="section-header center-text">
+                <span class="section-subtitle" data-i18n="experience-subtitle">Career Path</span>
+                <h2 class="section-title" data-i18n="experience-title">Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-date" data-i18n="exp-1-date">2023 - Present</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-1-title">Freelance Graphic Designer</h3>
+                        <p data-i18n="exp-1-desc">Delivering tailored design solutions for diverse local clients. I balance precision and efficiency to meet strict deadlines while maintaining high client satisfaction.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left delay-100">
+                    <div class="timeline-date" data-i18n="exp-2-date">2022 - 2023</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-2-title">Skill Development</h3>
+                        <p data-i18n="exp-2-desc">Intensive self-directed learning and practical application of Adobe Creative Suite, focusing on mastering visual communication principles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-box reveal-up">
+                <h2 data-i18n="contact-title">Let's Create Together</h2>
+                <p data-i18n="contact-desc">Ready to elevate your visual identity? I’m currently available for freelance projects.</p>                <div class="contact-links">
+                    <a href="mailto:abdoshaparo@gmail.com" class="btn btn-primary contact-cta">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span data-i18n="contact-btn-email">Email Me</span>
+                    </a>
+                    
+                    <!-- Social Links -->
+                    <div class="social-icons-wrapper">
+                        <a href="https://wa.me/201148303848" class="social-icon icon-whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1CQwdXcYoA/" class="social-icon icon-facebook" target="_blank" rel="noopener noreferrer" title="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/shaparo__1430?igsh=MWp5aWQ2OGk1b3k0ZQ==" class="social-icon icon-instagram" target="_blank" rel="noopener noreferrer" title="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdo-shaparo-a815b7394" class="social-icon icon-linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-socials">
+                <a href="https://wa.me/201148303848" class="footer-social-link" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://www.facebook.com/share/1CQwdXcYoA/" class="footer-social-link" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/shaparo__1430?igsh=MWp5aWQ2OGk1b3k0ZQ==" class="footer-social-link" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/abdo-shaparo-a815b7394" class="footer-social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <p><span data-i18n="footer-rights">&copy; 2026 Abdelrahman Ahmed. All Rights Reserved.</span></p>
+            <p class="footer-note"><span data-i18n="footer-built">Designed & Built with</span> <i class="fa-solid fa-heart"></i></p>
+        </div>
+    </footer>
+ 
+    <script src="script.js"></script>
+</body>
+
+</html>
