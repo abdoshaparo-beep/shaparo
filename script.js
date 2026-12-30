@@ -11,7 +11,7 @@ const translations = {
         'hero-desc': 'Creative graphic designer crafting visually compelling narratives with precision and passion. I transform concepts into impactful realities.',
         'hero-btn-work': 'View My Work',
         'hero-btn-contact': "Let's Talk",
-        'character-speech': 'Welcome to my portfolio! 👋',
+        'character-speech': 'Hey there! Welcome! 👋',
         'about-huge-firstname': 'Abdel<br>rahman',
         'about-huge-lastname': 'Ahmed',
         'about-subtitle': 'Who I Am',
@@ -35,23 +35,52 @@ const translations = {
         'service-3-desc': 'High-end retouching, color correction, and surreal composition for professional-grade imagery.',
         'service-4-title': 'Motion Graphics',
         'service-4-desc': 'Bringing static ideas to life with dynamic motion, video editing, and visual storytelling.',
-        'portfolio-subtitle': 'My Work',
-        'portfolio-title': 'Selected Projects',
-        'project-1-title': 'Social Media Campaign',
-        'project-1-cat': 'Branding / Social',
-        'project-1-desc': 'A strategic social media visual suite designed to maximize engagement and brand consistency.',
-        'project-2-title': 'Visual Content Design',
-        'project-2-cat': 'Print / Digital',
-        'project-2-desc': 'Clean, clear, and consistency-focused designs that establish a strong visual identity.',
-        'project-3-title': 'Surreal Manipulation',
-        'project-3-cat': 'Art Direction / Editing',
-        'project-3-desc': 'Complex photo manipulation showcasing enhanced realism, detail, and artistic flair.',
-        'project-4-title': 'Experimental Art',
-        'project-4-cat': '3D / Typography',
-        'project-4-desc': 'Self-initiated exploration of new styles, ideas, and design techniques.',
-        'project-5-title': 'Character Animation',
-        'project-5-cat': 'Motion / Rigging',
-        'project-5-desc': 'Real-time 2D character puppetry and rigging using Adobe Character Animator for dynamic storytelling.',
+        'cap-subtitle': 'What I Can Do',
+        'cap-title': 'Crafted For Your Brand',
+        'cap-intro': 'Pick any style you need — every piece is tailored from scratch to make your brand impossible to ignore.',
+        'cap-filter-all': 'All',
+        'cap-filter-branding': 'Branding & Social',
+        'cap-filter-photo': 'Photo & Print',
+        'cap-filter-motion': 'Motion & 2D',
+        'cap-1-tag': 'High Engagement',
+        'cap-1-title': 'Scroll-Stopping Social Campaigns',
+        'cap-1-desc': 'Complete Instagram, Facebook & TikTok visual suites — launch posts, carousels, stories, and ad creatives built to convert.',
+        'cap-1-c1': 'Ad Creatives',
+        'cap-1-c2': 'Carousels',
+        'cap-1-c3': 'Story Kits',
+        'cap-2-tag': 'Identity',
+        'cap-2-title': 'Brand & Visual Identity',
+        'cap-2-desc': 'Logos, color palettes, typography rules, and clean brand guidelines that give your business an unforgettable look.',
+        'cap-2-c1': 'Logos',
+        'cap-2-c2': 'Color Systems',
+        'cap-2-c3': 'Guidelines',
+        'cap-3-tag': 'Compositing',
+        'cap-3-title': 'Photo Manipulation & Retouch',
+        'cap-3-desc': 'Cinematic lighting, surreal composites, product staging, and crisp color grading ready for ads and thumbnails.',
+        'cap-3-c1': 'Product Ads',
+        'cap-3-c2': 'Thumbnails',
+        'cap-3-c3': 'Color Grade',
+        'cap-4-tag': 'Motion',
+        'cap-4-title': 'Motion Graphics & Reels',
+        'cap-4-desc': 'Dynamic logo reveals, kinetic typography, smooth transitions, and snappy editing built to keep viewers watching.',
+        'cap-4-c1': 'Reels & Shorts',
+        'cap-4-c2': 'Logo Intros',
+        'cap-4-c3': 'Video Editing',
+        'cap-5-tag': 'Character',
+        'cap-5-title': '2D Character Animation',
+        'cap-5-desc': 'Custom rigged 2D mascots and talking characters with expressive lip-sync for explainer videos and social content.',
+        'cap-5-c1': 'Rigging',
+        'cap-5-c2': 'Lip-Sync',
+        'cap-5-c3': 'Mascots',
+        'cap-6-tag': 'Print & Type',
+        'cap-6-title': 'Posters, Print & Layouts',
+        'cap-6-desc': 'Sharp event posters, menus, flyers, and editorial layouts crafted with bold typography and print-ready precision.',
+        'cap-6-c1': 'Posters',
+        'cap-6-c2': 'Menus & Flyers',
+        'cap-6-c3': 'Typography',
+        'cap-cta-title': 'Have an idea in mind?',
+        'cap-cta-desc': "Tell me what you're imagining — I'll turn it into a sharp, scroll-stopping visual.",
+        'cap-cta-btn': 'Start a Project',
         'experience-subtitle': 'Career Path',
         'experience-title': 'Experience',
         'exp-1-date': '2023 - Present',
@@ -65,13 +94,6 @@ const translations = {
         'contact-btn-email': 'Email Me',
         'footer-rights': '© 2026 Abdelrahman Ahmed. All Rights Reserved.',
         'footer-built': 'Designed & Built with',
-        'intro-portfolio-badge': 'CREATIVE PORTFOLIO ✦ 2026',
-        'intro-designer-name': 'ABDELRAHMAN AHMED',
-        'intro-role-1': 'Graphic Designer',
-        'intro-role-2': 'Visual Artist',
-        'intro-role-3': 'Motion & Branding',
-        'intro-enter-btn': 'Explore Portfolio',
-        'intro-skip': 'Skip',
         'logo-sub': 'Design'
     },
     ar: {
@@ -85,7 +107,7 @@ const translations = {
         'hero-desc': 'مصمم جرافيك مبتكر يصيغ قصصًا بصرية مقنعة بدقة وشغف. أحول المفاهيم الإبداعية إلى واقع ملموس ومؤثر.',
         'hero-btn-work': 'عرض أعمالي',
         'hero-btn-contact': 'لنبدأ التحدث',
-        'character-speech': 'أهلاً بك في معرض أعمالي! 👋',
+        'character-speech': 'أهلاً بيك! نورت موقعي 👋',
         'about-huge-firstname': 'عبدالرحمن',
         'about-huge-lastname': 'أحمد',
         'about-subtitle': 'من أكون',
@@ -109,23 +131,52 @@ const translations = {
         'service-3-desc': 'تعديل احترافي عالي المستوى، تصحيح الألوان، وتركيب الصور السريالية للوصول إلى جودة صور سينمائية ودعائية.',
         'service-4-title': 'الرسوم المتحركة (موشن)',
         'service-4-desc': 'إحياء الأفكار الثابتة بموشن ديناميكي، تعديل الفيديو والمونتاج، وسرد القصص المرئية المبتكرة.',
-        'portfolio-subtitle': 'أعمالي المختارة',
-        'portfolio-title': 'مشاريع مميزة',
-        'project-1-title': 'حملة تواصل اجتماعي',
-        'project-1-cat': 'العلامة التجارية / السوشيال ميديا',
-        'project-1-desc': 'مجموعة مرئيات إستراتيجية لحملة تسويقية تهدف إلى زيادة التفاعل وضمان اتساق هوية العلامة التجارية.',
-        'project-2-title': 'تصميم محتوى مرئي',
-        'project-2-cat': 'مطبوعات / رقمي',
-        'project-2-desc': 'تصميمات واضحة وبسيطة تركز على الاتساق وتبني هوية مرئية متينة لعلامتك التجارية.',
-        'project-3-title': 'معالجة صور سريالية',
-        'project-3-cat': 'التوجيه الفني / التعديل',
-        'project-3-desc': 'تركيب ومعالجة صور معقدة تبرز الدقة الفائقة والواقعية واللمسة الفنية الفريدة للمصمم.',
-        'project-4-title': 'فن تجريبي',
-        'project-4-cat': 'ثلاثي الأبعاد / تايبوجرافي',
-        'project-4-desc': 'استكشاف شخصي غير تقليدي لأنماط تصميم جديدة وأفكار وتقنيات حديثة.',
-        'project-5-title': 'تحريك الشخصيات 2D',
-        'project-5-cat': 'موشن / ريجينج',
-        'project-5-desc': 'تحريك فوري للشخصيات الثنائية الأبعاد وتركيب الهياكل العظمية باستخدام Adobe Character Animator.',
+        'cap-subtitle': 'الشغل اللي أقدر أعمله',
+        'cap-title': 'تصميمات تليق ببراندك',
+        'cap-intro': 'اختار الستايل اللي محتاجه — كل تصميم بيتبني من الصفر مخصوص عشان يخلي براندك ملفت ولا يمكن يتجاهلوه.',
+        'cap-filter-all': 'الكل',
+        'cap-filter-branding': 'سوشيال وهوية',
+        'cap-filter-photo': 'صور ومطبوعات',
+        'cap-filter-motion': 'موشن و2D',
+        'cap-1-tag': 'تفاعل عالي',
+        'cap-1-title': 'حملات سوشيال ميديا تخطف العين',
+        'cap-1-desc': 'باكجات متكاملة لإنستجرام وفيسبوك وتيك توك — بوستات، كاروسيل، ستوريز، وإعلانات معمولة عشان تجيب نتيجة.',
+        'cap-1-c1': 'إعلانات ممولة',
+        'cap-1-c2': 'كاروسيل',
+        'cap-1-c3': 'ستوري كيت',
+        'cap-2-tag': 'هوية بصرية',
+        'cap-2-title': 'بناء البراند والهوية الكاملة',
+        'cap-2-desc': 'شعارات، باليتات ألوان، قواعد خطوط، ودليل هوية نظيف يدي مشروعك شكل ثابت ومحترف ومميز.',
+        'cap-2-c1': 'لوجوهات',
+        'cap-2-c2': 'ألوان وهوية',
+        'cap-2-c3': 'دليل براند',
+        'cap-3-tag': 'معالجة ودمج',
+        'cap-3-title': 'دمج وتعديل الصور السينمائي',
+        'cap-3-desc': 'إضاءة واقعية، تركيب سريالي، عرض منتجات بشكل احترافي، وتصحيح ألوان جاهز للإعلانات والثمبنيلز.',
+        'cap-3-c1': 'صور منتجات',
+        'cap-3-c2': 'ثمبنيلز',
+        'cap-3-c3': 'تصحيح ألوان',
+        'cap-4-tag': 'موشن',
+        'cap-4-title': 'موشن جرافيك وريلز سريعة',
+        'cap-4-desc': 'تحريك شعارات، نصوص حركية، انتقالات ناعمة، ومونتاج إيقاعي يخلي المشاهد يكمل الفيديو للآخر.',
+        'cap-4-c1': 'ريلز وشورتس',
+        'cap-4-c2': 'إنترو لوجو',
+        'cap-4-c3': 'مونتاج فيديو',
+        'cap-5-tag': 'شخصيات',
+        'cap-5-title': 'تحريك شخصيات 2D',
+        'cap-5-desc': 'تصميم وريجينج شخصيات كرتونية متكلمة مع تزامن حركة الشفايف لفيديوهات الشرح ومحتوى السوشيال.',
+        'cap-5-c1': 'ريجينج',
+        'cap-5-c2': 'ليب سينك',
+        'cap-5-c3': 'ماسكت براند',
+        'cap-6-tag': 'مطبوعات وخطوط',
+        'cap-6-title': 'بوسترات ومطبوعات وتايبوجرافي',
+        'cap-6-desc': 'بوسترات إيفنتات، منيوهات، فلايرات، وتنسيق مجلات بخطوط جريئة ودقة جاهزة للطباعة.',
+        'cap-6-c1': 'بوسترات',
+        'cap-6-c2': 'منيو وفلاير',
+        'cap-6-c3': 'تايبوجرافي',
+        'cap-cta-title': 'عندك فكرة في دماغك؟',
+        'cap-cta-desc': 'احكيلي الفكرة — وأنا هحولها لتصميم قوي يلفت الانتباه فوراً.',
+        'cap-cta-btn': 'ابدأ مشروعك',
         'experience-subtitle': 'المسيرة المهنية',
         'experience-title': 'الخبرة العملية',
         'exp-1-date': '٢٠٢٣ - الآن',
@@ -139,13 +190,6 @@ const translations = {
         'contact-btn-email': 'راسلني بريدياً',
         'footer-rights': 'جميع الحقوق محفوظة © ٢٠٢٦ عبدالرحمن أحمد.',
         'footer-built': 'تم التصميم والبرمجة بكل حب',
-        'intro-portfolio-badge': 'معرض الأعمال الإبداعي ✦ ٢٠٢٦',
-        'intro-designer-name': 'عبدالرحمن أحمد',
-        'intro-role-1': 'مصمم جرافيك',
-        'intro-role-2': 'فنان بصري',
-        'intro-role-3': 'موشن وهوية بصرية',
-        'intro-enter-btn': 'استكشف المعرض',
-        'intro-skip': 'تخطي',
         'logo-sub': 'تصميم'
     }
 };
@@ -223,26 +267,38 @@ const body = document.body;
 const icon = themeToggle.querySelector('i');
 
 const savedTheme = localStorage.getItem('theme');
+const systemLightQuery = window.matchMedia
+    ? window.matchMedia('(prefers-color-scheme: light)')
+    : null;
 
-// Activate dark cosmic space theme by default unless explicitly set to light
-if (savedTheme !== 'light') {
-    body.classList.add('dark-mode');
-    icon.classList.replace('fa-moon', 'fa-sun');
-} else {
-    body.classList.remove('dark-mode');
-    icon.classList.replace('fa-sun', 'fa-moon');
+function applyTheme(isDark) {
+    if (isDark) {
+        body.classList.add('dark-mode');
+        icon.classList.replace('fa-moon', 'fa-sun');
+    } else {
+        body.classList.remove('dark-mode');
+        icon.classList.replace('fa-sun', 'fa-moon');
+    }
+}
+
+// Respect phone Light/Dark mode on first visit; honor manual toggle afterwards
+const initialDark = savedTheme
+    ? savedTheme === 'dark'
+    : !(systemLightQuery && systemLightQuery.matches);
+applyTheme(initialDark);
+
+if (systemLightQuery && systemLightQuery.addEventListener) {
+    systemLightQuery.addEventListener('change', (e) => {
+        if (!localStorage.getItem('theme')) {
+            applyTheme(!e.matches);
+        }
+    });
 }
 
 themeToggle.addEventListener('click', () => {
-    body.classList.toggle('dark-mode');
-
-    if (body.classList.contains('dark-mode')) {
-        localStorage.setItem('theme', 'dark');
-        icon.classList.replace('fa-moon', 'fa-sun');
-    } else {
-        localStorage.setItem('theme', 'light');
-        icon.classList.replace('fa-sun', 'fa-moon');
-    }
+    const nextIsDark = !body.classList.contains('dark-mode');
+    applyTheme(nextIsDark);
+    localStorage.setItem('theme', nextIsDark ? 'dark' : 'light');
 });
 
 // Language Switcher Toggle Logic
@@ -352,6 +408,39 @@ const heroVisual = document.getElementById('hero-character-stage');
 const characterBubble = document.getElementById('character-bubble');
 const characterSpeechText = document.getElementById('character-speech-text');
 
+const characterWaveHand = document.getElementById('character-wave-hand');
+
+// Public greeting trigger: avatar waves "Hi" with its hand & pops speech bubble
+window.triggerAvatarGreeting = function () {
+    const currentLang = document.documentElement.getAttribute('lang') || 'en';
+    const greetText = currentLang === 'ar'
+        ? 'أهلاً بيك! نورت موقعي 👋'
+        : 'Hey there! Welcome! 👋';
+
+    if (characterSpeechText) {
+        characterSpeechText.textContent = greetText;
+    }
+
+    if (characterCard) {
+        characterCard.classList.remove('is-greeting');
+        void characterCard.offsetWidth;
+        characterCard.classList.add('is-greeting');
+    }
+
+    if (characterWaveHand) {
+        characterWaveHand.classList.remove('is-waving');
+        void characterWaveHand.offsetWidth;
+        characterWaveHand.classList.add('is-waving');
+    }
+
+    if (characterBubble) {
+        characterBubble.classList.add('active');
+        setTimeout(() => {
+            characterBubble.classList.remove('active');
+        }, 4200);
+    }
+};
+
 if (characterCard && heroVisual) {
     // 3D Parallax Tilt Effect
     let bounds;
@@ -430,6 +519,12 @@ if (characterCard && heroVisual) {
             bubbleTimeout = setTimeout(() => {
                 characterBubble.classList.remove('active');
             }, 3500);
+        }
+
+        if (characterWaveHand) {
+            characterWaveHand.classList.remove('is-waving');
+            void characterWaveHand.offsetWidth;
+            characterWaveHand.classList.add('is-waving');
         }
     });
 }
@@ -754,45 +849,96 @@ if (characterCard && heroVisual) {
 })();
 
 /* ====================================================
-   3D CINEMATIC INTRO & CREATIVE INFINITY ANIMATION
+   MANDATORY SALAWAT GATE & ANIMATED PERSUADING AVATAR
    ==================================================== */
-(function init3DIntroAndLogo() {
-    const introOverlay = document.getElementById('shaparo-3d-intro');
-    const canvas = document.getElementById('intro-3d-canvas');
-    if (!introOverlay || !canvas) return;
-
-    const ctx = canvas.getContext('2d');
-    const introStage = document.getElementById('intro-stage');
-    const enterBtn = document.getElementById('intro-enter-btn');
-    const skipBtn = document.getElementById('intro-skip-btn');
-    const skipRingFill = document.getElementById('skip-ring-fill');
+(function initSalawatGate() {
+    const gate = document.getElementById('salawat-gate');
+    const canvas = document.getElementById('salawat-particles');
+    const card = document.getElementById('salawat-card');
+    const avatarStage = document.getElementById('salawat-avatar-stage');
+    const avatarFrame = document.getElementById('salawat-avatar-frame');
+    const bubble = document.getElementById('salawat-bubble');
+    const bubbleText = document.getElementById('salawat-bubble-text');
+    const btn = document.getElementById('salawat-btn');
+    const rippleHost = document.getElementById('salawat-ripple-host');
+    const enterBox = document.getElementById('salawat-enter-box');
+    const enterFill = document.getElementById('salawat-enter-fill');
+    const enterNowBtn = document.getElementById('salawat-enter-now');
     const navbarInfinityBadge = document.getElementById('navbar-infinity-badge');
-    const introReplayBtn = document.getElementById('intro-replay-btn');
-    const brandLogo = document.getElementById('brand-logo');
 
+    if (!gate || !btn) return;
+
+    const PERSUADE_LINES = [
+        'يلا يا صاحبي صلي على النبي وهتكسب حسنات ببلاش! ✨',
+        'ثانية واحدة بس.. دوس على الزرار واكسب أجر كبير 🤍',
+        'متبخلش بالصلاة على النبي، هتاخد دعوة حلوة كمان! 😄',
+        'يلا بقى مستني إيه؟ الموقع مش هيفتح غير لما تصلي عليه 😉',
+        'صلي على النبي وافتح الموقع ببركة ورضا ✨'
+    ];
+
+    const NUDGE_LINES = [
+        'لأ مش هسيبك تعدي غير لما تدوس! 😅',
+        'يعم دوس على الزرار، هتكسب حسنات والله! 🙏',
+        'الموقع قافل لحد ما تصلي على النبي يا باشا 😉'
+    ];
+
+    const REPLIES = [
+        'تسلم يا باشا',
+        'حبيبي يا معلم',
+        'يا اخي بحبك والله يا اخويا واقسم بالله'
+    ];
+
+    const PERSUADE_INTERVAL_MS = 3200;
+    const AUTO_ENTER_MS = 2400;
+
+    let hasClicked = false;
+    let isClosing = false;
+    let persuadeIndex = 0;
+    let nudgeIndex = 0;
+    let lastReplyIndex = -1;
+    let autoEnterTimer = null;
+    let persuadeTimer = null;
+    let animId = null;
+
+    // Detect phone/system light mode for canvas particle palette
+    const lightModeQuery = window.matchMedia
+        ? window.matchMedia('(prefers-color-scheme: light)')
+        : null;
+
+    function getPalette() {
+        if (lightModeQuery && lightModeQuery.matches) {
+            // Light Mode: White, Blue & Purple
+            return {
+                ambient: ['#2563eb', '#38bdf8', '#7c3aed', '#a855f7'],
+                burst: ['#2563eb', '#3b82f6', '#38bdf8', '#7c3aed', '#a855f7', '#ffffff']
+            };
+        }
+        // Dark Mode: Black & Purple
+        return {
+            ambient: ['#9333ea', '#a855f7', '#c084fc', '#e9d5ff'],
+            burst: ['#7e22ce', '#9333ea', '#a855f7', '#c084fc', '#e9d5ff', '#ffffff']
+        };
+    }
+
+    // Lock page scroll and interaction behind the mandatory gate
+    const siblings = Array.from(document.body.children).filter(
+        el => el !== gate && el.tagName !== 'SCRIPT'
+    );
+    document.body.style.overflow = 'hidden';
+    siblings.forEach(el => {
+        el.setAttribute('inert', '');
+    });
+
+    // Subtle canvas: calm ambient sparkles + click celebration bursts
+    const ctx = canvas ? canvas.getContext('2d') : null;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
     let width = 0;
     let height = 0;
-    let dpr = Math.min(window.devicePixelRatio || 1, 2);
-    let animId = null;
-    let isIntroActive = true;
-    let introStartTime = Date.now();
-    const INTRO_DURATION_MS = 2700; // 2.7 seconds auto showcase (reduced by 1.5s)
-
-    // Lock body scroll during intro
-    document.body.style.overflow = 'hidden';
-
-    // 3D Engine Variables
-    let rotX = 0.2;
-    let rotY = 0;
-    let rotZ = 0.1;
-    let targetRotX = 0;
-    let targetRotY = 0;
-
-    // Mouse coordinates relative to center (-1 to +1)
-    let mouseNormX = 0;
-    let mouseNormY = 0;
+    const ambient = [];
+    const bursts = [];
 
     function resizeCanvas() {
+        if (!canvas || !ctx) return;
         dpr = Math.min(window.devicePixelRatio || 1, 2);
         width = window.innerWidth;
         height = window.innerHeight;
@@ -802,388 +948,449 @@ if (characterCard && heroVisual) {
         canvas.style.height = height + 'px';
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
-    window.addEventListener('resize', () => {
-        resizeCanvas();
-    });
-    resizeCanvas();
 
-    // Mouse & Touch 3D Tilt interaction
-    window.addEventListener('mousemove', (e) => {
-        if (!isIntroActive) return;
-        const cx = window.innerWidth / 2;
-        const cy = window.innerHeight / 2;
-        mouseNormX = (e.clientX - cx) / cx;
-        mouseNormY = (e.clientY - cy) / cy;
-
-        targetRotY = mouseNormX * 0.45;
-        targetRotX = -mouseNormY * 0.35;
-
-        if (introStage) {
-            introStage.style.transform = `perspective(1200px) rotateX(${-mouseNormY * 12}deg) rotateY(${mouseNormX * 16}deg)`;
+    function initAmbient() {
+        ambient.length = 0;
+        const colors = getPalette().ambient;
+        const count = 44;
+        for (let i = 0; i < count; i++) {
+            ambient.push({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                r: Math.random() * 2.2 + 0.9,
+                vx: (Math.random() - 0.5) * 0.25,
+                vy: -Math.random() * 0.35 - 0.1,
+                alpha: Math.random() * 0.52 + 0.22,
+                phase: Math.random() * Math.PI * 2,
+                color: colors[i % colors.length]
+            });
         }
-    });
+    }
 
-    window.addEventListener('touchmove', (e) => {
-        if (!isIntroActive || !e.touches[0]) return;
-        const touch = e.touches[0];
-        const cx = window.innerWidth / 2;
-        const cy = window.innerHeight / 2;
-        mouseNormX = (touch.clientX - cx) / cx;
-        mouseNormY = (touch.clientY - cy) / cy;
-        targetRotY = mouseNormX * 0.4;
-        targetRotX = -mouseNormY * 0.3;
-        if (introStage) {
-            introStage.style.transform = `perspective(1200px) rotateX(${-mouseNormY * 10}deg) rotateY(${mouseNormX * 12}deg)`;
-        }
-    }, { passive: true });
-
-    // 3D Stardust Particle Constellation
-    const NUM_PARTICLES = 65;
-    const particles = [];
-    for (let i = 0; i < NUM_PARTICLES; i++) {
-        const u = Math.random();
-        const v = Math.random();
-        const theta = u * 2.0 * Math.PI;
-        const phi = Math.acos(2.0 * v - 1.0);
-        const r = Math.cbrt(Math.random()) * 260 + 40;
-        const sinPhi = Math.sin(phi);
-        particles.push({
-            x: r * sinPhi * Math.cos(theta),
-            y: r * sinPhi * Math.sin(theta) * 0.55,
-            z: r * Math.cos(phi),
-            size: Math.random() * 2.2 + 0.8,
-            color: Math.random() > 0.4 ? '#38bdf8' : (Math.random() > 0.5 ? '#c084fc' : '#ffffff'),
-            alpha: Math.random() * 0.7 + 0.3,
-            pulseSpeed: Math.random() * 0.03 + 0.015,
-            pulsePhase: Math.random() * Math.PI * 2
+    function recolorAmbient() {
+        const colors = getPalette().ambient;
+        ambient.forEach((p, i) => {
+            p.color = colors[i % colors.length];
         });
     }
 
-    // Comets / Photons racing the 3D infinity path
-    const comets = [
-        { t: 0, speed: 0.016, color: '#38bdf8', size: 5, trail: [] },
-        { t: Math.PI, speed: 0.016, color: '#c084fc', size: 4.5, trail: [] },
-        { t: Math.PI * 0.5, speed: -0.012, color: '#ffffff', size: 3.5, trail: [] }
-    ];
-
-    // Shockwave Rings at (0, 0, 0)
-    const shockwaves = [];
-    function spawnShockwave() {
-        shockwaves.push({
-            radius: 5,
-            maxRadius: 180,
-            alpha: 0.8,
-            speed: 3.5
-        });
-    }
-    let lastShockwaveTime = 0;
-
-    // 3D Rotation Transform helper
-    function rotate3D(x, y, z, rx, ry, rz) {
-        // Rotate X
-        const cosX = Math.cos(rx), sinX = Math.sin(rx);
-        const y1 = y * cosX - z * sinX;
-        const z1 = y * sinX + z * cosX;
-
-        // Rotate Y
-        const cosY = Math.cos(ry), sinY = Math.sin(ry);
-        const x2 = x * cosY + z1 * sinY;
-        const z2 = -x * sinY + z1 * cosY;
-
-        // Rotate Z
-        const cosZ = Math.cos(rz), sinZ = Math.sin(rz);
-        const x3 = x2 * cosZ - y1 * sinZ;
-        const y3 = x2 * sinZ + y1 * cosZ;
-
-        return { x: x3, y: y3, z: z2 };
+    function spawnBurst(originX, originY) {
+        const colors = getPalette().burst;
+        const count = 36;
+        for (let i = 0; i < count; i++) {
+            const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.28;
+            const speed = Math.random() * 5.2 + 2.4;
+            bursts.push({
+                x: originX,
+                y: originY,
+                vx: Math.cos(angle) * speed,
+                vy: Math.sin(angle) * speed - 1.2,
+                size: Math.random() * 4.2 + 2.2,
+                life: 1,
+                decay: Math.random() * 0.018 + 0.014,
+                color: colors[Math.floor(Math.random() * colors.length)],
+                shape: Math.random() > 0.45 ? 'star' : 'circle',
+                rot: Math.random() * Math.PI * 2,
+                vRot: (Math.random() - 0.5) * 0.16
+            });
+        }
     }
 
-    // Parametric Infinity Curve Point in 3D
-    function getInfinityPoint(t, a, b, c) {
-        // Parametric Lemniscate of Gerono in 3D
-        const x = a * Math.sin(t);
-        const y = (b * 0.5) * Math.sin(2 * t);
-        const z = c * Math.cos(t);
-        return { x, y, z };
+    function drawFourPointStar(x, y, radius, rot) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rot);
+        ctx.beginPath();
+        for (let i = 0; i < 8; i++) {
+            const r = i % 2 === 0 ? radius : radius * 0.36;
+            const a = (i * Math.PI) / 4;
+            if (i === 0) ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+            else ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r);
+        }
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
     }
 
-    // Main 3D Render Loop
-    function render3D() {
-        if (!isIntroActive) return;
+    function renderParticles() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width, height);
 
-        const w = window.innerWidth;
-        const h = window.innerHeight;
-        const cx = w / 2;
-        const cy = h / 2;
+        // Ambient floating sparks
+        for (let i = 0; i < ambient.length; i++) {
+            const p = ambient[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            p.phase += 0.025;
+            if (p.y < -10) {
+                p.y = height + 10;
+                p.x = Math.random() * width;
+            }
+            if (p.x < -10) p.x = width + 10;
+            if (p.x > width + 10) p.x = -10;
 
-        ctx.clearRect(0, 0, w, h);
+            const a = p.alpha * (0.55 + 0.45 * Math.sin(p.phase));
+            ctx.globalAlpha = a;
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+        }
 
-        // Responsive Curve Scale
-        const scaleA = Math.min(w * 0.28, 230);
-        const scaleB = Math.min(w * 0.26, 210);
-        const scaleC = Math.min(w * 0.12, 110);
+        // Click burst particles
+        for (let i = bursts.length - 1; i >= 0; i--) {
+            const b = bursts[i];
+            b.x += b.vx;
+            b.y += b.vy;
+            b.vy += 0.09;
+            b.vx *= 0.985;
+            b.rot += b.vRot;
+            b.life -= b.decay;
 
-        // Smooth rotation easing
-        rotY += (targetRotY - rotY) * 0.05 + 0.007;
-        rotX += (targetRotX - rotX) * 0.05 + 0.003;
-        rotZ += 0.002;
+            if (b.life <= 0) {
+                bursts.splice(i, 1);
+                continue;
+            }
 
-        const fov = 420;
-
-        // 1. Draw 3D Stardust Particles
-        for (let i = 0; i < particles.length; i++) {
-            const p = particles[i];
-            p.pulsePhase += p.pulseSpeed;
-            const currentAlpha = p.alpha * (0.6 + 0.4 * Math.sin(p.pulsePhase));
-
-            const rotated = rotate3D(p.x, p.y, p.z, rotX * 0.6, rotY * 0.8, rotZ * 0.5);
-            const pScale = fov / (fov + rotated.z);
-            if (pScale > 0) {
-                const sx = cx + rotated.x * pScale;
-                const sy = cy + rotated.y * pScale;
-                const sz = p.size * pScale;
-
+            ctx.globalAlpha = Math.max(0, b.life);
+            ctx.fillStyle = b.color;
+            ctx.shadowColor = b.color;
+            ctx.shadowBlur = 10;
+            if (b.shape === 'star') {
+                drawFourPointStar(b.x, b.y, b.size * 1.35, b.rot);
+            } else {
                 ctx.beginPath();
-                ctx.arc(sx, sy, sz, 0, Math.PI * 2);
-                ctx.fillStyle = p.color;
-                ctx.globalAlpha = Math.max(0, Math.min(currentAlpha * (0.3 + pScale * 0.7), 1));
-                ctx.shadowColor = p.color;
-                ctx.shadowBlur = 8 * pScale;
+                ctx.arc(b.x, b.y, b.size * 0.7, 0, Math.PI * 2);
                 ctx.fill();
             }
         }
         ctx.shadowBlur = 0;
         ctx.globalAlpha = 1;
 
-        // 2. Draw 3D Infinity Ribbon Structure
-        const NUM_SEGMENTS = 160;
-        const ribbonPoints = [];
-
-        for (let i = 0; i <= NUM_SEGMENTS; i++) {
-            const t = (i / NUM_SEGMENTS) * Math.PI * 2;
-            const pt = getInfinityPoint(t, scaleA, scaleB, scaleC);
-            const rot = rotate3D(pt.x, pt.y, pt.z, rotX, rotY, rotZ);
-
-            const projScale = fov / (fov + rot.z);
-            const sx = cx + rot.x * projScale;
-            const sy = cy + rot.y * projScale;
-
-            ribbonPoints.push({
-                sx, sy, z: rot.z, scale: projScale, t
-            });
-        }
-
-        // Draw Continuous Glowing Curve with Depth Sorting
-        for (let i = 0; i < ribbonPoints.length - 1; i++) {
-            const p1 = ribbonPoints[i];
-            const p2 = ribbonPoints[i + 1];
-
-            const avgZ = (p1.z + p2.z) / 2;
-            const depthFactor = (avgZ + scaleC) / (scaleC * 2 + 1); // 0 (back) to 1 (front)
-            const alpha = 0.25 + depthFactor * 0.7;
-            const lineWidth = (1.5 + depthFactor * 3.5) * p1.scale;
-
-            ctx.beginPath();
-            ctx.moveTo(p1.sx, p1.sy);
-            ctx.lineTo(p2.sx, p2.sy);
-
-            // Shifting gradient color along curve
-            const hue = 190 + (p1.t / (Math.PI * 2)) * 120; // Cyan (190) to Violet/Magenta (310)
-            ctx.strokeStyle = `hsla(${hue}, 95%, 65%, ${alpha})`;
-            ctx.lineWidth = lineWidth;
-            ctx.shadowColor = `hsla(${hue}, 95%, 60%, 0.8)`;
-            ctx.shadowBlur = (6 + depthFactor * 14) * p1.scale;
-            ctx.stroke();
-        }
-        ctx.shadowBlur = 0;
-
-        // 3. Draw Traveling Photons / Comets & Trails
-        const now = Date.now();
-        comets.forEach(comet => {
-            comet.t = (comet.t + comet.speed + Math.PI * 2) % (Math.PI * 2);
-
-            const pt = getInfinityPoint(comet.t, scaleA, scaleB, scaleC);
-            const rot = rotate3D(pt.x, pt.y, pt.z, rotX, rotY, rotZ);
-            const pScale = fov / (fov + rot.z);
-            const sx = cx + rot.x * pScale;
-            const sy = cy + rot.y * pScale;
-
-            // Spawn shockwave when near center crossover
-            if (Math.abs(pt.x) < 18 && Math.abs(pt.y) < 18 && now - lastShockwaveTime > 550) {
-                spawnShockwave();
-                lastShockwaveTime = now;
-            }
-
-            // Save trail
-            comet.trail.push({ sx, sy, pScale, alpha: 1 });
-            if (comet.trail.length > 18) comet.trail.shift();
-
-            // Draw comet trail
-            for (let j = 0; j < comet.trail.length; j++) {
-                const tr = comet.trail[j];
-                tr.alpha *= 0.88;
-                const trailSize = (comet.size * 0.6) * (j / comet.trail.length) * tr.pScale;
-
-                ctx.beginPath();
-                ctx.arc(tr.sx, tr.sy, Math.max(1, trailSize), 0, Math.PI * 2);
-                ctx.fillStyle = comet.color;
-                ctx.globalAlpha = tr.alpha * 0.6;
-                ctx.fill();
-            }
-
-            // Draw comet head with intense radial aura
-            const headSize = comet.size * pScale;
-            const grad = ctx.createRadialGradient(sx, sy, 0, sx, sy, headSize * 3);
-            grad.addColorStop(0, '#ffffff');
-            grad.addColorStop(0.3, comet.color);
-            grad.addColorStop(1, 'transparent');
-
-            ctx.beginPath();
-            ctx.arc(sx, sy, headSize * 3, 0, Math.PI * 2);
-            ctx.fillStyle = grad;
-            ctx.globalAlpha = 0.9;
-            ctx.fill();
-
-            ctx.beginPath();
-            ctx.arc(sx, sy, headSize, 0, Math.PI * 2);
-            ctx.fillStyle = '#ffffff';
-            ctx.globalAlpha = 1;
-            ctx.shadowColor = comet.color;
-            ctx.shadowBlur = 15;
-            ctx.fill();
-            ctx.shadowBlur = 0;
-        });
-
-        // 4. Draw Center Shockwaves
-        for (let k = shockwaves.length - 1; k >= 0; k--) {
-            const sw = shockwaves[k];
-            sw.radius += sw.speed;
-            sw.alpha *= 0.94;
-
-            if (sw.alpha < 0.02 || sw.radius > sw.maxRadius) {
-                shockwaves.splice(k, 1);
-                continue;
-            }
-
-            ctx.save();
-            ctx.beginPath();
-            ctx.ellipse(cx, cy, sw.radius * 1.4, sw.radius * 0.7, rotZ, 0, Math.PI * 2);
-            ctx.strokeStyle = `rgba(56, 189, 248, ${sw.alpha * 0.7})`;
-            ctx.lineWidth = 2;
-            ctx.shadowColor = '#38bdf8';
-            ctx.shadowBlur = 10;
-            ctx.stroke();
-            ctx.restore();
-        }
-
-        // 5. Update Skip Progress Ring
-        const elapsed = Date.now() - introStartTime;
-        const progress = Math.min(elapsed / INTRO_DURATION_MS, 1);
-        if (skipRingFill) {
-            const offset = 100 - (progress * 100);
-            skipRingFill.style.strokeDashoffset = offset;
-        }
-
-        // Auto Transition Check
-        if (elapsed >= INTRO_DURATION_MS) {
-            finishIntro();
-            return;
-        }
-
-        animId = requestAnimationFrame(render3D);
+        animId = requestAnimationFrame(renderParticles);
     }
 
-    // Finish & Transition to Main Website
-    let isTransitioning = false;
-    function finishIntro() {
-        if (isTransitioning || !isIntroActive) return;
-        isTransitioning = true;
+    function handleResize() {
+        resizeCanvas();
+    }
 
-        introOverlay.classList.add('intro-closing');
+    if (lightModeQuery && lightModeQuery.addEventListener) {
+        lightModeQuery.addEventListener('change', recolorAmbient);
+    }
 
-        // Trigger ignition burst on Navbar Infinity Logo
+    if (canvas && ctx) {
+        resizeCanvas();
+        initAmbient();
+        window.addEventListener('resize', handleResize);
+        animId = requestAnimationFrame(renderParticles);
+    }
+
+    // Update avatar speech bubble with pop animation
+    function showBubbleMessage(text) {
+        if (!bubble || !bubbleText) return;
+        bubbleText.textContent = text;
+        bubble.classList.remove('is-popping');
+        void bubble.offsetWidth;
+        bubble.classList.add('is-popping');
+    }
+
+    function triggerAvatarAnim(className) {
+        if (!avatarFrame) return;
+        avatarFrame.classList.remove('is-persuading', 'is-happy');
+        void avatarFrame.offsetWidth;
+        avatarFrame.classList.add(className);
+    }
+
+    // Avatar automatically cycles through persuasive lines until user clicks
+    function startPersuading() {
+        clearInterval(persuadeTimer);
+        persuadeTimer = setInterval(() => {
+            if (hasClicked || isClosing) {
+                clearInterval(persuadeTimer);
+                return;
+            }
+            persuadeIndex = (persuadeIndex + 1) % PERSUADE_LINES.length;
+            showBubbleMessage(PERSUADE_LINES[persuadeIndex]);
+            triggerAvatarAnim('is-persuading');
+        }, PERSUADE_INTERVAL_MS);
+    }
+
+    startPersuading();
+
+    // Subtle 3D tilt on avatar stage following pointer
+    if (avatarStage) {
+        gate.addEventListener('mousemove', (e) => {
+            if (isClosing) return;
+            const rect = avatarStage.getBoundingClientRect();
+            const relX = (e.clientX - (rect.left + rect.width / 2)) / (window.innerWidth / 2);
+            const relY = (e.clientY - (rect.top + rect.height / 2)) / (window.innerHeight / 2);
+            avatarStage.style.setProperty('--ax', `${relX * 14}deg`);
+            avatarStage.style.setProperty('--ay', `${-relY * 10}deg`);
+        });
+    }
+
+    // Clicking the avatar itself makes it eagerly persuade you
+    if (avatarFrame) {
+        avatarFrame.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (isClosing) return;
+            if (!hasClicked) {
+                persuadeIndex = (persuadeIndex + 1) % PERSUADE_LINES.length;
+                showBubbleMessage(PERSUADE_LINES[persuadeIndex]);
+                triggerAvatarAnim('is-persuading');
+                startPersuading();
+            } else {
+                triggerAvatarAnim('is-happy');
+            }
+        });
+    }
+
+    // Playful nudge reminding the user the click is mandatory
+    function nudgeButton() {
+        if (hasClicked || isClosing) return;
+        btn.classList.remove('is-nudging');
+        void btn.offsetWidth;
+        btn.classList.add('is-nudging');
+
+        const line = NUDGE_LINES[nudgeIndex % NUDGE_LINES.length];
+        nudgeIndex += 1;
+        showBubbleMessage(line);
+        triggerAvatarAnim('is-persuading');
+        startPersuading();
+        btn.focus();
+    }
+
+    // Subtle magnetic hover effect on the button
+    btn.addEventListener('mousemove', (e) => {
+        const rect = btn.getBoundingClientRect();
+        const relX = (e.clientX - (rect.left + rect.width / 2)) / (rect.width / 2);
+        const relY = (e.clientY - (rect.top + rect.height / 2)) / (rect.height / 2);
+        btn.style.setProperty('--mx', `${relX * 7}px`);
+        btn.style.setProperty('--my', `${relY * 5}px`);
+    });
+
+    btn.addEventListener('mouseleave', () => {
+        btn.style.setProperty('--mx', '0px');
+        btn.style.setProperty('--my', '0px');
+    });
+
+    function createRipple(clientX, clientY) {
+        if (!rippleHost) return;
+        const rect = btn.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        const ripple = document.createElement('span');
+        ripple.className = 'salawat-ripple';
+        ripple.style.width = `${size}px`;
+        ripple.style.height = `${size}px`;
+        ripple.style.left = `${(clientX || rect.left + rect.width / 2) - rect.left}px`;
+        ripple.style.top = `${(clientY || rect.top + rect.height / 2) - rect.top}px`;
+        rippleHost.appendChild(ripple);
+        ripple.addEventListener('animationend', () => ripple.remove());
+    }
+
+    function pickReply() {
+        let idx = Math.floor(Math.random() * REPLIES.length);
+        if (REPLIES.length > 1 && idx === lastReplyIndex) {
+            idx = (idx + 1) % REPLIES.length;
+        }
+        lastReplyIndex = idx;
+        return REPLIES[idx];
+    }
+
+    function resetEnterProgress() {
+        if (!enterFill) return;
+        enterFill.style.transition = 'none';
+        enterFill.style.width = '0%';
+        void enterFill.offsetWidth;
+        enterFill.style.transition = `width ${AUTO_ENTER_MS}ms linear`;
+        enterFill.style.width = '100%';
+    }
+
+    function closeGate() {
+        if (!hasClicked || isClosing) return;
+        isClosing = true;
+        clearTimeout(autoEnterTimer);
+        clearInterval(persuadeTimer);
+
+        gate.classList.add('salawat-closing');
+        siblings.forEach(el => {
+            el.removeAttribute('inert');
+        });
+
         if (navbarInfinityBadge) {
             navbarInfinityBadge.classList.remove('logo-ignited');
-            void navbarInfinityBadge.offsetWidth; // trigger reflow
+            void navbarInfinityBadge.offsetWidth;
             navbarInfinityBadge.classList.add('logo-ignited');
         }
 
-        // Complete closing after animation
         setTimeout(() => {
-            isIntroActive = false;
-            cancelAnimationFrame(animId);
-            introOverlay.style.display = 'none';
+            if (animId) cancelAnimationFrame(animId);
+            window.removeEventListener('resize', handleResize);
+            if (lightModeQuery && lightModeQuery.removeEventListener) {
+                lightModeQuery.removeEventListener('change', recolorAmbient);
+            }
+            gate.style.display = 'none';
             document.body.style.overflow = '';
-            isTransitioning = false;
-        }, 650);
+            // Trigger Hero Avatar "Hi" wave greeting right when entering the site!
+            if (typeof window.triggerAvatarGreeting === 'function') {
+                window.triggerAvatarGreeting();
+            }
+        }, 660);
     }
 
-    // Replay Function (Public API)
-    window.playIntro3D = function () {
-        if (isIntroActive) return;
-        isIntroActive = true;
-        isTransitioning = false;
-        introStartTime = Date.now();
+    // Handle mandatory Salawat button click
+    btn.addEventListener('click', (e) => {
+        if (isClosing) return;
+        hasClicked = true;
+        clearInterval(persuadeTimer);
 
-        document.body.style.overflow = 'hidden';
-        introOverlay.style.display = 'flex';
-        introOverlay.classList.remove('intro-closing');
+        const rect = btn.getBoundingClientRect();
+        const originX = e.clientX || rect.left + rect.width / 2;
+        const originY = e.clientY || rect.top + rect.height / 2;
 
-        if (introStage) {
-            introStage.style.transform = 'none';
+        createRipple(originX, originY);
+        spawnBurst(originX, originY);
+
+        // Also pop a smaller celebration burst from the avatar!
+        if (avatarFrame) {
+            const aRect = avatarFrame.getBoundingClientRect();
+            spawnBurst(aRect.left + aRect.width / 2, aRect.top + aRect.height / 2);
         }
 
-        // Restart animation loop
-        resizeCanvas();
-        animId = requestAnimationFrame(render3D);
-    };
+        btn.classList.remove('is-nudging', 'is-pulsing');
+        void btn.offsetWidth;
+        btn.classList.add('is-pulsing');
 
-    // Event Listeners
-    if (enterBtn) {
-        enterBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            finishIntro();
+        if (card) card.classList.add('is-answered');
+        if (bubble) bubble.classList.add('is-answered');
+        if (avatarFrame) avatarFrame.classList.add('is-answered');
+
+        triggerAvatarAnim('is-happy');
+        showBubbleMessage(pickReply());
+
+        if (enterBox) enterBox.hidden = false;
+        resetEnterProgress();
+        clearTimeout(autoEnterTimer);
+        autoEnterTimer = setTimeout(closeGate, AUTO_ENTER_MS);
+    });
+
+    // Optional instant enter button shown only AFTER clicking Salawat
+    if (enterNowBtn) {
+        enterNowBtn.addEventListener('click', () => {
+            closeGate();
         });
     }
 
-    if (skipBtn) {
-        skipBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            finishIntro();
-        });
-    }
-
-    // Keyboard controls (Esc or Space to skip)
-    window.addEventListener('keydown', (e) => {
-        if (isIntroActive && (e.key === 'Escape' || e.key === ' ')) {
-            finishIntro();
+    // Clicking outside the button before clicking it cannot dismiss the gate
+    gate.addEventListener('click', (e) => {
+        if (hasClicked || isClosing) return;
+        if (!btn.contains(e.target) && (!avatarFrame || !avatarFrame.contains(e.target))) {
+            nudgeButton();
         }
     });
 
-    // Replay Button in Navbar
-    if (introReplayBtn) {
-        introReplayBtn.addEventListener('click', (e) => {
+    // Block Escape/Space bypass before clicking the button
+    window.addEventListener('keydown', (e) => {
+        if (isClosing || gate.style.display === 'none') return;
+        if (!hasClicked && (e.key === 'Escape' || (e.key === ' ' && e.target !== btn))) {
             e.preventDefault();
-            if (mobileMenu && navMenu) {
-                mobileMenu.classList.remove('active');
-                navMenu.classList.remove('active');
-            }
-            window.playIntro3D();
-        });
-    }
+            nudgeButton();
+        }
+    });
 
-    // Clicking Navbar Brand Logo to Replay 3D Intro
-    if (brandLogo) {
-        brandLogo.addEventListener('click', (e) => {
-            // If already at top of home, replay 3D intro
-            if (window.scrollY < 100) {
-                e.preventDefault();
-                window.playIntro3D();
-            }
-        });
-    }
+    // Focus the button for immediate accessibility
+    btn.focus();
+})();
 
-    // Start 3D Render Loop
-    animId = requestAnimationFrame(render3D);
+/* ====================================================
+   FLOATING ADOBE CREATIVE CLOUD BACKGROUND ICONS
+   ==================================================== */
+(function initFloatingAdobeIcons() {
+    const layer = document.getElementById('adobe-bg-layer');
+    if (!layer) return;
+
+    const apps = [
+        { code: 'Ps', color: '#0284c7', bgLight: 'rgba(224, 242, 254, 0.72)', bgDark: 'rgba(0, 30, 54, 0.58)', shadow: 'rgba(2, 132, 199, 0.35)' },
+        { code: 'Ai', color: '#ea580c', bgLight: 'rgba(255, 237, 213, 0.72)', bgDark: 'rgba(51, 20, 0, 0.58)', shadow: 'rgba(234, 88, 12, 0.35)' },
+        { code: 'Ae', color: '#7c3aed', bgLight: 'rgba(237, 233, 254, 0.74)', bgDark: 'rgba(28, 10, 56, 0.6)', shadow: 'rgba(124, 58, 237, 0.38)' },
+        { code: 'Pr', color: '#9333ea', bgLight: 'rgba(243, 232, 255, 0.72)', bgDark: 'rgba(32, 0, 51, 0.58)', shadow: 'rgba(147, 51, 234, 0.36)' },
+        { code: 'Id', color: '#db2777', bgLight: 'rgba(252, 231, 243, 0.7)', bgDark: 'rgba(56, 8, 30, 0.56)', shadow: 'rgba(219, 39, 119, 0.34)' },
+        { code: 'Ch', color: '#2563eb', bgLight: 'rgba(219, 234, 254, 0.72)', bgDark: 'rgba(10, 24, 58, 0.58)', shadow: 'rgba(37, 99, 235, 0.35)' },
+        { code: 'Lr', color: '#0ea5e9', bgLight: 'rgba(224, 242, 254, 0.68)', bgDark: 'rgba(4, 30, 48, 0.56)', shadow: 'rgba(14, 165, 233, 0.34)' },
+        { code: 'Xd', color: '#c026d3', bgLight: 'rgba(250, 232, 255, 0.7)', bgDark: 'rgba(48, 8, 52, 0.56)', shadow: 'rgba(192, 38, 211, 0.34)' }
+    ];
+
+    // Even horizontal spread across desktop & mobile screens
+    const count = window.innerWidth < 640 ? 10 : 16;
+
+    for (let i = 0; i < count; i++) {
+        const app = apps[i % apps.length];
+        const el = document.createElement('span');
+        el.className = 'bg-adobe-icon';
+        el.textContent = app.code;
+
+        const size = Math.round(42 + Math.random() * 26); // 42px - 68px
+        const leftPct = (i / count) * 92 + Math.random() * 6;
+        const duration = (22 + Math.random() * 18).toFixed(1);
+        const delay = -(Math.random() * parseFloat(duration)).toFixed(1);
+        const sway = Math.round(18 + Math.random() * 34) * (Math.random() > 0.5 ? 1 : -1);
+        const rot = Math.round(-22 + Math.random() * 44);
+        const opacity = (0.16 + Math.random() * 0.14).toFixed(2);
+        const staticTop = Math.round(8 + Math.random() * 82);
+
+        el.style.width = `${size}px`;
+        el.style.height = `${size}px`;
+        el.style.fontSize = `${Math.round(size * 0.39)}px`;
+        el.style.left = `${leftPct.toFixed(2)}%`;
+        el.style.setProperty('--ab-color', app.color);
+        el.style.setProperty('--ab-bg-light', app.bgLight);
+        el.style.setProperty('--ab-bg-dark', app.bgDark);
+        el.style.setProperty('--ab-shadow', app.shadow);
+        el.style.setProperty('--ab-dur', `${duration}s`);
+        el.style.setProperty('--ab-delay', `${delay}s`);
+        el.style.setProperty('--ab-sway', `${sway}px`);
+        el.style.setProperty('--ab-rot', `${rot}deg`);
+        el.style.setProperty('--ab-opacity', opacity);
+        el.style.setProperty('--ab-static-top', `${staticTop}%`);
+
+        layer.appendChild(el);
+    }
+})();
+
+/* ====================================================
+   CREATIVE CAPABILITIES: FILTER PILLS & SPOTLIGHT
+   ==================================================== */
+(function initCapabilitiesShowcase() {
+    const filterBtns = document.querySelectorAll('.cap-filter-btn');
+    const cards = document.querySelectorAll('.cap-card');
+    if (!cards.length) return;
+
+    filterBtns.forEach(button => {
+        button.addEventListener('click', () => {
+            const filter = button.getAttribute('data-filter');
+            filterBtns.forEach(b => b.classList.remove('active'));
+            button.classList.add('active');
+
+            cards.forEach(card => {
+                const cat = card.getAttribute('data-category');
+                const match = filter === 'all' || cat === filter;
+                card.classList.toggle('is-hidden', !match);
+                if (match) {
+                    card.classList.add('active');
+                }
+            });
+        });
+    });
+
+    // Radial cursor spotlight tracking on each card
+    cards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const x = ((e.clientX - rect.left) / rect.width) * 100;
+            const y = ((e.clientY - rect.top) / rect.height) * 100;
+            card.style.setProperty('--spot-x', `${x}%`);
+            card.style.setProperty('--spot-y', `${y}%`);
+        });
+    });
 })();
 
